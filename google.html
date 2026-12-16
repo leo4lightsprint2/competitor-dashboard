@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google — Competitor Focus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Competitor focus</p>
+          <h1>Google</h1>
+        </div>
+        <div class="topbar-actions">
+          <a class="back-link" href="index.html">← Dashboard</a>
+          <div class="status-pill">Tracking since 2019</div>
+        </div>
+      </header>
+
+      <main class="dashboard">
+        <section class="kpis">
+          <article class="card kpi-card accent-blue">
+            <span class="label">Market share</span>
+            <strong>27.4%</strong>
+            <small>+1.8% vs last month</small>
+          </article>
+          <article class="card kpi-card accent-green">
+            <span class="label">Growth</span>
+            <strong>11.2%</strong>
+            <small>Steady, cloud-led</small>
+          </article>
+          <article class="card kpi-card accent-gold">
+            <span class="label">Sentiment</span>
+            <strong>4.3/5</strong>
+            <small>Stable across sources</small>
+          </article>
+          <article class="card kpi-card accent-pink">
+            <span class="label">Retention</span>
+            <strong>92%</strong>
+            <small>Best in the set</small>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="card chart-card">
+            <div class="card-header">
+              <div>
+                <p class="eyebrow">Performance</p>
+                <h2>Google revenue trend</h2>
+              </div>
+              <button class="ghost-button">Quarter</button>
+            </div>
+
+            <div class="chart-area">
+              <div class="bars" id="revenueBars"></div>
+            </div>
+          </article>
+
+          <aside class="card summary-card">
+            <div class="card-header compact">
+              <div>
+                <p class="eyebrow">Mix</p>
+                <h2>Product share</h2>
+              </div>
+            </div>
+
+            <ul class="movement-list" id="productList"></ul>
+          </aside>
+        </section>
+
+        <section class="table-card card">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">Watchlist</p>
+              <h2>Recent signals</h2>
+            </div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Signal</th>
+                <th>Area</th>
+                <th>Impact</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="signalsBody"></tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+
+    <script src="google.js"></script>
+  </body>
+</html>

@@ -60,6 +60,29 @@ h2 {
   font-size: 1.2rem;
 }
 
+.topbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.back-link {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(148, 163, 184, 0.06);
+}
+
+.back-link:hover {
+  color: var(--text);
+  border-color: rgba(88, 166, 255, 0.45);
+}
+
 .status-pill {
   border: 1px solid rgba(88, 166, 255, 0.35);
   background: rgba(88, 166, 255, 0.08);
