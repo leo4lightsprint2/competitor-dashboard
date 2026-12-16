@@ -9,6 +9,7 @@ const movementData = [
 ];
 
 const competitors = [
+  { brand: "Google", share: "27.4%", growth: "+11.2%", retention: "92%", sentiment: "4.3/5" },
   { brand: "Northstar", share: "26.4%", growth: "+18.2%", retention: "91%", sentiment: "4.8/5" },
   { brand: "Orbit Labs", share: "21.1%", growth: "+14.7%", retention: "88%", sentiment: "4.6/5" },
   { brand: "BluePeak", share: "18.9%", growth: "+12.4%", retention: "84%", sentiment: "4.5/5" },
